@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date: 3-12-2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -27,6 +27,7 @@ Publish the website in Localhost.
 ## PROGRAM :
 
 ## OUTPUT:
-
+![alt text](image.png)
+![alt text](image-2.png)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
